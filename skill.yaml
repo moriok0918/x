@@ -1,0 +1,5 @@
+name: "x_browser_posting"
+title: "Post to X via the signed-in browser"
+description: "Post to the @syowamtg X account from the signed-in browser, with source-checked prices, Foil/Normal labeling, and an approval step before posting."
+category: "Work and knowledge"
+include_in_prompt: false
