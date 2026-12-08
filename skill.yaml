@@ -1,5 +1,5 @@
 name: "x_browser_posting"
 title: "Post to X via the signed-in browser"
-description: "Post to the @syowamtg X account from the signed-in browser, with source-checked prices, Foil/Normal labeling, and a report to the user after posting."
+description: "Post to the @syowamtg X account from the signed-in browser, with source-checked prices, Foil/Normal labeling, a report to the user after posting, and post-publish funnel measurement using X post analytics cross-checked in Google Analytics."
 category: "Work and knowledge"
 include_in_prompt: false
